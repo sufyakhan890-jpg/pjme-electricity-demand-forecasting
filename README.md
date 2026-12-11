@@ -54,4 +54,5 @@ Python, pandas, NumPy, scikit-learn, XGBoost, TensorFlow / Keras, Matplotlib, se
 
 ## Author
 
-<your name>
+<Sufyan Akhatar
+  >
